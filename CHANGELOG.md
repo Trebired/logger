@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.0.4
+
+- Raised the dependency ranges to the current releases: `@trebired/result` to `^1.4.1`, `@trebired/utils` to `^0.9.7`.
+- Moved the repository's own Code Discipline config to `@trebired/code-discipline` 8 and the named preset `@trebired/configs/code-discipline/preset_01` from `@trebired/configs` 0.6.0.
+
 ## 3.0.3
 
 - `loadCachedConfigSync` takes the boundary directory `findConfigSync` already accepted, so a caller can say where the search for `.trebired/logger/config.ts` stops. Without one the search still walks to the filesystem root, which lets a package that carries no config of its own inherit the prefix of whatever sits above it on disk.
