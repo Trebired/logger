@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.0.5
+
+- `LogInstance` and `BrowserLogInstance` declare the six default levels, `debug`, `info`, `success`, `warn`, `fail` and `error`, as `(group, message, metadata?) => void`. Every logger has them, but the types carried them only through `Record<string, any>`. A consumer typed against a logger shape such as `{ info?: ... }` rejected a real instance as having no properties in common, and an application had to wrap or cast its logger to hand it to a package.
+
 ## 3.0.4
 
 - Raised the dependency ranges to the current releases: `@trebired/result` to `^1.4.1`, `@trebired/utils` to `^0.9.7`.

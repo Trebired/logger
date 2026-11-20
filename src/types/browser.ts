@@ -1,4 +1,4 @@
-import type { BrowserTransportContext, ConsoleOptions, LogEntry, LogLevelConfig, RedactOptions } from "./common.js";
+import type { BrowserTransportContext, ConsoleOptions, DefaultLogLevelMethods, LogEntry, LogLevelConfig, RedactOptions } from "./common.js";
 
 type BrowserBatchOptions = {
   size?: number;
@@ -48,7 +48,7 @@ type BrowserLogStats = {
   transports: string[];
 };
 
-type BrowserLogInstance = Record<string, any>& {
+type BrowserLogInstance = Record<string, any>&DefaultLogLevelMethods& {
   group(groupName?: string): Record<string, any>;
   withScope(source?: string | null, groupName?: string, instance?: string | number | null): Record<string, any>;
   setEnabled(flag: boolean): void;

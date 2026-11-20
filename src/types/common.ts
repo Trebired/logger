@@ -9,6 +9,17 @@ type LogLevelConfig = {
   bold?: boolean;
 };
 
+type LogLevelMethod = (group: string, message: unknown, metadata?: unknown) => void;
+
+type DefaultLogLevelMethods = {
+  debug: LogLevelMethod;
+  info: LogLevelMethod;
+  success: LogLevelMethod;
+  warn: LogLevelMethod;
+  fail: LogLevelMethod;
+  error: LogLevelMethod;
+};
+
 type ConsoleOptions = {
   enabled?: boolean;
   colors?: boolean;
@@ -89,6 +100,7 @@ export type {
   BrowserLogStreamContext,
   BrowserTransportContext,
   ConsoleOptions,
+  DefaultLogLevelMethods,
   LogEntry,
   LogLevelConfig,
   LogOrigin,

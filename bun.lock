@@ -9,7 +9,7 @@
         "@trebired/utils": "^0.9.7",
       },
       "devDependencies": {
-        "@trebired/code-discipline": "^8.0.1",
+        "@trebired/code-discipline": "^8.0.3",
         "@trebired/configs": "^0.6.0",
         "@types/bun": "^1.3.14",
         "@types/node": "^24.13.3",
@@ -34,7 +34,7 @@
 
     "@package/result": ["@trebired/result@1.4.1", "", { "dependencies": { "@package/logger-adapter": "npm:@trebired/logger-adapter@^0.6.0", "@trebired/utils": "^0.9.3" } }, "sha512-OLOouHM+Na3m4+FyKE3vkiJyKDtkcFDcmr0IIrhh+PldryYwHiZPs0EK5gwexpggneDsygEDg38uHopFavBTCQ=="],
 
-    "@trebired/code-discipline": ["@trebired/code-discipline@8.0.1", "", { "dependencies": { "@package/logger": "npm:@trebired/logger@^3.0.0", "@package/result": "npm:@trebired/result@^1.2.8", "@trebired/utils": "^0.9.7", "typescript": "^6.0.3" }, "bin": { "code-discipline": "dist/cli.js" } }, "sha512-36kN97KeIUxSOTJ30RukcdMdk9oJjUYzQHt9Z5q0Nj9S0gJ819mrtC0XKINyp59RAyF8q9HTBqR/5IQ4v6BmsA=="],
+    "@trebired/code-discipline": ["@trebired/code-discipline@8.0.3", "", { "dependencies": { "@package/logger": "npm:@trebired/logger@^3.0.0", "@package/result": "npm:@trebired/result@^1.2.8", "@trebired/utils": "^0.9.7", "typescript": "^6.0.3" }, "bin": { "code-discipline": "dist/cli.js" } }, "sha512-sOHWB6+mr0pIEsByu36xezIRMTaa90LFy3SgtSsTIlHg+qMnkIS+NHRGotxHUDC/GWglrrIi+MqiIY9yomPBww=="],
 
     "@trebired/configs": ["@trebired/configs@0.6.0", "", { "peerDependencies": { "@trebired/frontend": "^29.11.0" }, "optionalPeers": ["@trebired/frontend"] }, "sha512-/qQOLly4VYoyfMGzNOmUpl8L2hfPABJBfYLGvxeHYQmZz8nGxUOUpCjfLxWuPgz/CbKuNflFSWGa8Rm4JaB8AQ=="],
 

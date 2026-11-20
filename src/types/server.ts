@@ -1,5 +1,6 @@
 import type {
   ConsoleOptions,
+  DefaultLogLevelMethods,
   LogEntry,
   LogLevelConfig,
   RedactOptions,
@@ -56,7 +57,7 @@ type LogStats = {
   closed: boolean;
 };
 
-type LogInstance = Record<string, any>& {
+type LogInstance = Record<string, any>&DefaultLogLevelMethods& {
   group(groupName?: string): Record<string, any>;
   withScope(
     source?: string | null,

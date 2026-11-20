@@ -67,4 +67,5 @@ verifyNoGuardLeavesRecordsAlone();
 verifyGuardUnregisters();
 
 const log = createLog({ console: true, save: false });
+
 log.info("verify.guard", "Log group guard verification succeeded.");

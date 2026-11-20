@@ -75,7 +75,7 @@ async function writeConsumerMainRuntime(consumerDir) {
       "const entry = result.entries[0];",
       "if (entry.group !== 'consumer.runtime.test') throw new Error(`config prefix was not applied: ${entry.group}`);",
       "await log.close();",
-      "const fixture = await import('@fixture/package-logger-user');",
+      "const fixture = await import('@trebired/fixture-package-logger-user');",
       "await fixture.runPackageLogger();",
       "const packageResult = await mod.queryLogs('./package-logs', { search: 'package keep' });",
       "const packageEntry = packageResult.entries[0];",
@@ -88,15 +88,15 @@ async function writeConsumerPackageLoggerFixture(consumerDir) {
   const fixtureDir = path.join(
     consumerDir,
     "node_modules",
-    "@fixture",
-    "package-logger-user",
+    "@trebired",
+    "fixture-package-logger-user",
   );
 
   await fs.mkdir(path.join(fixtureDir, ".trebired", "logger"), {
       recursive: true,
   });
   await fs.writeFile(path.join(fixtureDir, "package.json"), JSON.stringify({
-        name: "@fixture/package-logger-user",
+        name: "@trebired/fixture-package-logger-user",
         type: "module",
         exports: "./index.mjs",
       }, null, 2));
